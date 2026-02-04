@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Exo', sans-serif;
+}
+
+/* NAVBAR STYLING */
+
+.navbar {
+    background-color: #E0E0E0;
+    padding: 0;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 0;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar li {
+    padding: 25px;
+}
+
+.navbar h1 {
+    margin: 0;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: black;
+}
+
+.navbar a:visited {
+    color: inherit;
+}
+
+.navbar .title-link {
+    background-color: black;
+}
+
+.navbar .people-link:has(.active) {
+  background-color: #BBDEFB
+}
+
+.navbar .planets-link:has(.active) {
+  background-color: #BBDEFB
+}
+
+.navbar .films-link:has(.active) {
+  background-color: #BBDEFB
+}
+
+.navbar .title-link a {
+    color: white;
+}
+
+.navbar .title-link a:visited {
+    color: white;
+}
+
+/* HOME PAGE STYLING */
+
+.home-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #E0E0E0;
+    padding: 85px;
+    color: black;
+    border: 3px black solid;
+    border-radius: 25px;
+}
+
+/* SIDEBAR STYLING */
+
+.sidebar {
+    width: 196.42px;
+    background-color: #E0E0E0;
+}
+
+.sidebar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.sidebar li {
+    margin: 0;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: black;
+    display: block;
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.sidebar a.active {
+    background-color: #BBDEFB;
+}
+
+.sidebar h3 {
+    margin: 0;
+}
+
+/* MAIN CONTENT STYLING */
+
+.content-layout {
+    display: flex;
+}
+
+.content-layout main {
+    flex: 1;
+    padding: 50px;
+}
